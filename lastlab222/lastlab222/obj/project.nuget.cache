@@ -1,0 +1,10 @@
+{
+  "version": 2,
+  "dgSpecHash": "HD924abKY7k=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\Артём\\source\\repos\\lastlab222\\lastlab222\\lastlab222.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\Артём\\.nuget\\packages\\winforms.datavisualization\\1.10.0\\winforms.datavisualization.1.10.0.nupkg.sha512"
+  ],
+  "logs": []
+}
